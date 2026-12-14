@@ -1,0 +1,28 @@
+{
+  "name": "b2b-lead-contact-tech-enricher",
+  "version": "1.0.0",
+  "description": "Zero-dependency B2B company website lead, decision-maker contact, tech stack (45+ signatures), ATS hiring, and DNS MX/SPF/DMARC enricher.",
+  "main": "index.cjs",
+  "bin": {
+    "b2b-lead-enrich": "./cli.cjs"
+  },
+  "scripts": {
+    "test": "node cli.cjs linear.app"
+  },
+  "keywords": [
+    "b2b",
+    "lead-enrichment",
+    "lead-generation",
+    "tech-stack-detector",
+    "contact-extractor",
+    "email-finder",
+    "mcp",
+    "x402",
+    "apify"
+  ],
+  "author": "NovaLabs (https://novalabs.bot.cd)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
